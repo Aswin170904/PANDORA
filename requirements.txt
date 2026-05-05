@@ -1,0 +1,13 @@
+pandas
+sqlalchemy
+python-dateutil
+loguru
+scikit-learn
+sentence-transformers
+transformers
+tqdm
+joblib
+streamlit
+plotly
+python-evtx
+regex
